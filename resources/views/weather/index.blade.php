@@ -11,10 +11,10 @@
   <tbody>
     @foreach ($weather as $day)
 
-  @if ($day['high'] >= 80)
-    <tr style="color: red;">
-  @elseif ($day['high'] < 60)
-    <tr style="color: blue;">
+  @if ($day['high'] >= 75)
+    <tr style="color: orange;">
+  @elseif ($day['high'] < 65)
+    <tr style="color:  blue;">
   @else
     <tr>
   @endif
@@ -28,5 +28,4 @@
 @endforeach
   </tbody>
 
-  <h1>My conditional color formatting may not apply due to the temperatures not being high or low enough</h1>
-</table>
+  </table>
